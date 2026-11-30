@@ -2,6 +2,8 @@
 
 > **Fork Note:** This repository is a fork of [`CHIGHT-USGS/SeismicData`](https://github.com/CHIGHT-USGS/SeismicData).
 
+> **Disclosure:** main.ipynb file is developed using a Gemini AI model.
+
 A Google Colab notebook (`main.ipynb`) and MiniSEED dataset (`SEP01.mseed`, `SEP02.mseed`, `SEP03.mseed`) for ingesting seismic waveform data, storing normalized records in SQLite (`seismic_data.db`), and rendering metadata, station locations, and helicorder waveform plots.
 
 ## Repository Structure
